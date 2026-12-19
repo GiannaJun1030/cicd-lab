@@ -10,3 +10,5 @@ jobs:
         run: echo "被 push 唤醒了，分支是 ${{ github.ref_name }}"
       - name: 看看机器环境
         run: uname -a
+      - name: 故意失败
+        run: exit 1
