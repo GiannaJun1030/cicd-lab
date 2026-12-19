@@ -1,0 +1,12 @@
+name: hello-ci
+
+on: push
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 打个招呼
+        run: echo "被 push 唤醒了，分支是 ${{ github.ref_name }}"
+      - name: 看看机器环境
+        run: uname -a
